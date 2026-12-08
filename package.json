@@ -1,0 +1,53 @@
+{
+  "name": "korean-life-records",
+  "version": "1.0.0",
+  "description": "병적증명, 여권 발급 이력·상태, 출입국 사실증명, 지방세·전기요금 납부 내역을 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean military service, passport, immigration, local tax and utility payment records.",
+  "keywords": [
+    "korean",
+    "korea",
+    "military-service",
+    "passport-status",
+    "immigration-record",
+    "병적증명서",
+    "여권발급이력",
+    "출입국사실증명",
+    "지방세납부",
+    "전기요금납부",
+    "자격증진위",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_military_service_cert?utm_source=npm&utm_medium=lib&utm_campaign=korean-life-records",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-life-records.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-life-records/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
