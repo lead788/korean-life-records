@@ -1,6 +1,6 @@
 {
   "name": "korean-life-records",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "병적증명, 여권 발급 이력·상태, 출입국 사실증명, 지방세·전기요금 납부 내역을 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean military service, passport, immigration, local tax and utility payment records.",
   "keywords": [
     "korean",
