@@ -36,7 +36,7 @@ export interface RequestMilitaryServiceCertInput {
 	sigungu: string;
 	/** 본거지의 도로명주소. 시도·시군구를 뺀 도로명과 건물번호를 넣습니다. 예: 경인로 123. 넣으면 신청서의 번지·상세주소를 주소검색 결과로 채웁니다. */
 	address?: string;
-	/** 본거지의 지번(본번-부번). addre 를 넣지 않을 때 대신 씁니다. 예: 123-4 */
+	/** 본거지의 지번(본번-부번). address 를 넣지 않을 때 대신 씁니다. 예: 123-4 */
 	bungi?: string;
 	/** 복무 상태. '복무 마침' 또는 '복무 안마침'(최근 1개월 이내 전역자 포함) 중 하나입니다. 생략하면 복무 마침으로 발급합니다. */
 	serviceStatus?: string;
